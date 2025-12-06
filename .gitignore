@@ -43,3 +43,22 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Ignore Copilot instructions file (local AI guidance)
+.github/copilot-instructions.md
+
+# Local configuration files
+local.properties
+
+# CocoaPods
+/ios/Pods/
+
+# Android Gradle cache
+/android/.gradle/
+
+# Generated package file
+.packages
+
+# Flutter tool files
+.flutter-plugins
+.flutter-plugins-dependencies
